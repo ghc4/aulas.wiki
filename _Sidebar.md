@@ -1,3 +1,5 @@
-##Teste de custom sidebar
+### Links
+
 [[Página principal|Home]]
+
 [[Binutils|Binutils]]
