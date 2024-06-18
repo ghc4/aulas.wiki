@@ -1,2 +1,3 @@
-Teste de custom sidebar
-[[Link Text|Home]]
+##Teste de custom sidebar
+[[Página principal|Home]]
+[[Binutils|Binutils]]
