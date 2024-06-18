@@ -1,0 +1,1 @@
+Teste de custom sidebar
